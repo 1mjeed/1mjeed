@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="AbdelMajeed Naser — .NET Backend Developer" /></p>
+<p align="center"><img src="header.svg" width="100%" alt="AbdelMajeed Naser — .NET Backend Developer" /></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+RESTful+APIs;Designing+Relational+Databases;Authentication+%26+Authorization" alt="Backend development focus" /></p>
 <p align="center">
 <a href="https://www.linkedin.com/in/abdelmajeed-nasser-a04081298"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -37,7 +37,7 @@ Completed a .NET development internship at Al-Baraah wal-Itqan for Software.
 
 ## `03` / How I build backend systems
 
-<p align="center"><img src="assets/architecture.svg" width="100%" alt="Conceptual request flow: Client, REST API, Services, Database" /></p>
+<p align="center"><img src="architecture.svg" width="100%" alt="Conceptual request flow: Client, REST API, Services, Database" /></p>
 
 ## `04` / Selected projects
 
